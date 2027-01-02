@@ -543,7 +543,7 @@ const papers = [
 const people = [
   ['vijay-masand', 'Dr. Vijay Masand, PhD', 'Co-Founder and Chief Scientific Officer', 'More than 21 years in QSAR, molecular docking and drug discovery, with 163 papers, over 3,000 citations and 3 patents. Associate Editor at Frontiers in Chemistry.'],
   ['sayanto-pal', 'Sayanto Pal, MS', 'Co-Founder and Chief Executive Officer', 'Computational biologist leading strategy, partnerships and commercialisation. Works across molecular biology, docking and simulation.'],
-  ['', 'Gaurav Masand, BTech', 'Platform Engineering', 'Core developer and systems architect of MolCache, PyChem-Dock and PyChem-Pro. IMU silver medallist.']];
+  ['', 'Gaurav Masand, BTech', 'Chief Technology Officer', 'Core developer and systems architect of MolCache, PyChem-Dock and PyChem-Pro. IMU silver medallist.']];
 
 $('flow').innerHTML = '<div></div>' + stages.map((s, i) => `<div class="st${i > 4 ? ' off' : ''}">${s}</div>`).join('') + tools.map(([n, a]) => `<div>${n}</div>` + a.map(v => v === 1 ? `<div class="on">${n}</div>` : v ? '<div class="dev">Coming soon</div>' : '<div class="no"></div>').join('')).join('');
 $('flows').innerHTML = stages.map((s, i) => { const t = tools.filter(x => x[1][i]).map(x => x[0] + (x[1][i] === 2 ? ' (coming soon)' : '')); return `<div class="${t.length ? '' : 'off'}"><span>${s}</span><span>${t.join(', ') || 'With partners'}</span></div>`; }).join('');
