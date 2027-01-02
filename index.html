@@ -76,6 +76,7 @@ nav .btn{min-height:44px;padding:0 18px}
 .prod{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);padding-block:clamp(32px,4.5vw,60px);border-top:1px solid var(--line);align-items:start}
 #products .wrap>h2{margin-bottom:clamp(32px,4vw,56px)}
 .story{margin-bottom:clamp(40px,5vw,72px)}
+.story img{width:100%;border-radius:10px;border:1px solid var(--line)}
 .story .src{margin-top:14px;color:var(--soft)}
 .suitehead{display:flex;justify-content:space-between;align-items:center;gap:16px}
 #products .suitehead h2{margin:0}
@@ -297,8 +298,8 @@ footer p{font-size:14px}
 <section id="products"><div class="wrap">
   <h2 style="max-width:none">From a pool of molecules to one that fits</h2>
   <figure class="story">
-    <video id="story" src="video/molcache.mp4" poster="video/molcache.jpg" width="1920" height="1080" muted loop playsinline controls preload="metadata" aria-label="Silent animation: a pool of molecules passes through MolCache, mirror-image forms get different chiral descriptors, an activity model ranks them, and the top-ranked form docks into the molecular surface of the SYK protein"></video>
-    <figcaption class="src">From a pool of molecules to one docked form. Descriptor values and ranking are illustrative. The docked molecule is GSK143, a published SYK inhibitor (<a href="https://www.rcsb.org/structure/3SRV">PDB 3SRV</a>), not a Prosanable compound.</figcaption>
+    <img id="story" src="video/molcache.jpg" width="1920" height="1080" loading="lazy" alt="Descriptor values for two mirror-image forms of a molecule, (3R,4R) and (3S,4S). Most are identical; only the chiral descriptors differ.">
+    <figcaption class="src">Two mirror-image forms of one molecule, compared by their descriptors. Values are illustrative. The molecule is GSK143, a published SYK inhibitor (<a href="https://www.rcsb.org/structure/3SRV">PDB 3SRV</a>), not a Prosanable compound.</figcaption>
   </figure>
   <div id="suite">
     <div class="suitehead"><h2>The Prosanable Suite</h2></div>
